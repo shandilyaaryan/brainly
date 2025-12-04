@@ -1,21 +1,12 @@
 {
   "name": "brainly",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/shandilyaaryan/brainly.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "module": "src/index.ts",
   "type": "module",
-  "bugs": {
-    "url": "https://github.com/shandilyaaryan/brainly/issues"
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
   },
-  "homepage": "https://github.com/shandilyaaryan/brainly#readme"
+  "peerDependencies": {
+    "typescript": "^5"
+  }
 }
